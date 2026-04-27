@@ -1,0 +1,54 @@
+<html>
+<head>
+<title>Array</title>
+</head>
+<body>
+<script>
+let fruits=["apple","mango","guava","lemon"];
+document.write(fruits.length);
+document.write("<br>"+fruits);
+fruits.push("orange");
+document.write("<br>"+fruits);
+fruits.pop();
+document.write("<br>"+fruits);
+fruits.shift();
+document.write("<br>"+fruits);
+fruits.unshift("banana");
+document.write("<br>"+fruits);
+let slicearray=fruits.slice(0,3);
+document.write("<br>"+slicearray);
+slicearray.reverse();
+document.write("<br>"+slicearray);
+fruits.sort();
+document.write("<br>"+fruits);
+</script>
+<script>
+let numbers=[10,20,30,40,50];
+numbers.splice(2,3);
+document.write(numbers);
+</script>
+<script>
+let fruit=["apple","mango","grapes"];
+fruit.splice(1,0,"orange");
+document.write("<br>"+fruit);
+</script>
+<script>
+let color=["red","black","white","brown"];
+color.splice(1,1,"pink");
+document.write("<br>"+color);
+</script>
+<!--
+
+<script>
+let color=["red" ,"orange","yellow"];
+color.join();
+document.write("<br>"+color);
+-->
+
+
+
+
+</script>
+
+</body>
+</html>
